@@ -1,0 +1,417 @@
+[2026-06-10 11:32:56] Mulai Color-to-Grayscale Conversion...
+[2026-06-10 11:32:56] Color-to-Grayscale Conversion selesai.
+[2026-06-10 11:33:04] Mulai Binarization...
+[2026-06-10 11:33:04] Binarization selesai.
+[2026-06-10 11:33:07] Mulai Create Dataset Inputs (average)...
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (0)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (1)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (2)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (3)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (4)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (5)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (6)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (7)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (8)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (9)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (10)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (11)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (12)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (13)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (14)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (15)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (16)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (17)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (18)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (19)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (0)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (1)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (2)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (3)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (4)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (5)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (6)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (7)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (8)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (9)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (10)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (11)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (12)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (13)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (14)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (15)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (16)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (17)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (18)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (19)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (0)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (1)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (2)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (3)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (4)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (5)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (6)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (7)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (8)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (9)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (10)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (11)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (12)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (13)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (14)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (15)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (16)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (17)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (18)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (19)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (0)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (1)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (2)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (3)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (4)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (5)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (6)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (7)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (8)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (9)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (10)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (11)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (12)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (13)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (14)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (15)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (16)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (17)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (18)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (19)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (0)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (1)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (2)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (3)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (4)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (5)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (6)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (7)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (8)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (9)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (10)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (11)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (12)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (13)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (14)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (15)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (16)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (17)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (18)_ready.jpg
+[2026-06-10 11:33:07] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (19)_ready.jpg
+[2026-06-10 11:33:07] Dataset Input disimpan: inputs_100_785.npy
+[2026-06-10 11:33:07] Mulai Create Dataset Labels...
+[2026-06-10 11:33:07] Dataset Labels disimpan: labels_100_6.npy
+[2026-06-10 11:34:11] Mulai Color-to-Grayscale Conversion...
+[2026-06-10 11:34:18] Color-to-Grayscale Conversion selesai.
+[2026-06-10 11:34:44] Mulai Binarization...
+[2026-06-10 11:40:14] Mulai Color-to-Grayscale Conversion...
+[2026-06-10 11:40:27] Color-to-Grayscale Conversion selesai.
+[2026-06-10 11:40:34] Mulai Binarization...
+[2026-06-10 11:42:14] Binarization selesai.
+[2026-06-10 11:42:28] Mulai Resizing (Pooling: average)...
+[2026-06-10 11:47:52] Resizing & Ready generation selesai.
+[2026-06-10 11:48:58] Mulai Create Dataset Inputs (average)...
+[2026-06-10 11:48:58] Dataset Input disimpan: inputs_100_785.npy
+[2026-06-10 11:48:58] Mulai Create Dataset Labels...
+[2026-06-10 11:48:58] Dataset Labels disimpan: labels_100_6.npy
+[2026-06-10 11:49:02] Mulai Randomize Dataset...
+[2026-06-10 11:49:02] Randomize Dataset selesai.
+[2026-06-10 11:49:05] Mulai Training ANN...
+[2026-06-10 11:49:05] Epoch = 1, Accuracy: 20.0%
+[2026-06-10 11:49:05] Epoch = 10, Accuracy: 97.0%
+[2026-06-10 11:49:05] Epoch = 20, Accuracy: 100.0%
+[2026-06-10 11:49:05] Epoch = 30, Accuracy: 100.0%
+[2026-06-10 11:49:05] Epoch = 40, Accuracy: 100.0%
+[2026-06-10 11:49:05] Epoch = 50, Accuracy: 100.0%
+[2026-06-10 11:49:06] Epoch = 60, Accuracy: 100.0%
+[2026-06-10 11:49:06] Epoch = 70, Accuracy: 100.0%
+[2026-06-10 11:49:06] Epoch = 80, Accuracy: 100.0%
+[2026-06-10 11:49:06] Epoch = 90, Accuracy: 100.0%
+[2026-06-10 11:49:06] Epoch = 100, Accuracy: 100.0%
+[2026-06-10 11:49:06] Training ANN Selesai.
+[2026-06-10 12:15:59] Mulai Training ANN...
+[2026-06-10 12:15:59] Epoch = 1, Accuracy: 29.0%
+[2026-06-10 12:15:59] Epoch = 10, Accuracy: 96.0%
+[2026-06-10 12:15:59] Epoch = 20, Accuracy: 99.0%
+[2026-06-10 12:15:59] Epoch = 30, Accuracy: 100.0%
+[2026-06-10 12:15:59] Epoch = 40, Accuracy: 100.0%
+[2026-06-10 12:16:00] Epoch = 50, Accuracy: 100.0%
+[2026-06-10 12:16:00] Epoch = 60, Accuracy: 100.0%
+[2026-06-10 12:16:00] Epoch = 70, Accuracy: 100.0%
+[2026-06-10 12:16:00] Epoch = 80, Accuracy: 100.0%
+[2026-06-10 12:16:00] Epoch = 90, Accuracy: 100.0%
+[2026-06-10 12:16:00] Epoch = 100, Accuracy: 100.0%
+[2026-06-10 12:16:00] Training ANN Selesai.
+[2026-06-10 12:26:28] Mulai Training ANN...
+[2026-06-10 12:26:28] Epoch = 1, Accuracy: 15.0%
+[2026-06-10 12:26:28] Epoch = 10, Accuracy: 94.0%
+[2026-06-10 12:26:28] Epoch = 20, Accuracy: 100.0%
+[2026-06-10 12:26:29] Epoch = 30, Accuracy: 100.0%
+[2026-06-10 12:26:29] Epoch = 40, Accuracy: 100.0%
+[2026-06-10 12:26:29] Epoch = 50, Accuracy: 100.0%
+[2026-06-10 12:26:29] Epoch = 60, Accuracy: 100.0%
+[2026-06-10 12:26:29] Epoch = 70, Accuracy: 100.0%
+[2026-06-10 12:26:29] Epoch = 80, Accuracy: 100.0%
+[2026-06-10 12:26:29] Epoch = 90, Accuracy: 100.0%
+[2026-06-10 12:26:29] Epoch = 100, Accuracy: 100.0%
+[2026-06-10 12:26:29] Training ANN Selesai.
+[2026-06-10 12:35:40] Mulai Color-to-Grayscale Conversion...
+[2026-06-10 12:35:59] Color-to-Grayscale Conversion selesai.
+[2026-06-10 12:36:03] Mulai Binarization...
+[2026-06-10 12:38:12] Binarization selesai.
+[2026-06-10 12:38:18] Mulai Resizing (Pooling: max)...
+[2026-06-10 12:45:39] Resizing & Ready generation selesai.
+[2026-06-10 12:46:48] Mulai Create Dataset Inputs (max)...
+[2026-06-10 12:46:48] Dataset Input disimpan: inputs_100_785.npy
+[2026-06-10 12:46:48] Mulai Create Dataset Labels...
+[2026-06-10 12:46:48] Dataset Labels disimpan: labels_100_6.npy
+[2026-06-10 12:46:51] Mulai Randomize Dataset...
+[2026-06-10 12:46:51] Randomize Dataset selesai.
+[2026-06-10 12:46:54] Mulai Training ANN...
+[2026-06-10 12:46:54] Epoch = 1, Accuracy: 36.0%
+[2026-06-10 12:46:54] Epoch = 10, Accuracy: 96.0%
+[2026-06-10 12:46:54] Epoch = 20, Accuracy: 100.0%
+[2026-06-10 12:46:54] Epoch = 30, Accuracy: 100.0%
+[2026-06-10 12:46:54] Epoch = 40, Accuracy: 100.0%
+[2026-06-10 12:46:54] Epoch = 50, Accuracy: 100.0%
+[2026-06-10 12:46:54] Epoch = 60, Accuracy: 100.0%
+[2026-06-10 12:46:54] Epoch = 70, Accuracy: 100.0%
+[2026-06-10 12:46:54] Epoch = 80, Accuracy: 100.0%
+[2026-06-10 12:46:55] Epoch = 90, Accuracy: 100.0%
+[2026-06-10 12:46:55] Epoch = 100, Accuracy: 100.0%
+[2026-06-10 12:46:55] Training ANN Selesai.
+[2026-06-12 22:49:12] Mulai Randomize Dataset...
+[2026-06-12 22:49:14] Mulai Create Dataset Inputs (average)...
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (0)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (1)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (2)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (3)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (4)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (5)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (6)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (7)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (8)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (9)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (10)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (11)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (12)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (13)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (14)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (15)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (16)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (17)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (18)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ca (19)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (0)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (1)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (2)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (3)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (4)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (5)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (6)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (7)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (8)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (9)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (10)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (11)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (12)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (13)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (14)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (15)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (16)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (17)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (18)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ga (19)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (0)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (1)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (2)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (3)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (4)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (5)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (6)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (7)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (8)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (9)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (10)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (11)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (12)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (13)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (14)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (15)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (16)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (17)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (18)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ja (19)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (0)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (1)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (2)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (3)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (4)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (5)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (6)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (7)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (8)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (9)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (10)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (11)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (12)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (13)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (14)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (15)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (16)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (17)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (18)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ka (19)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_na (0)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_na (1)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_na (2)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_na (3)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_na (4)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_na (5)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_na (6)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_na (7)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_na (8)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_na (9)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_na (10)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_na (11)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_na (12)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_na (13)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_na (14)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_na (15)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_na (16)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_na (17)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_na (18)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_na (19)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (0)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (1)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (2)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (3)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (4)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (5)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (6)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (7)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (8)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (9)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (10)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (11)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (12)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (13)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (14)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (15)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (16)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (17)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (18)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_nga (19)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_pa (0)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_pa (1)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_pa (2)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_pa (3)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_pa (4)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_pa (5)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_pa (6)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_pa (7)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_pa (8)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_pa (9)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_pa (10)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_pa (11)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_pa (12)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_pa (13)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_pa (14)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_pa (15)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_pa (16)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_pa (17)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_pa (18)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_pa (19)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ta (0)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ta (1)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ta (2)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ta (3)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ta (4)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ta (5)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ta (6)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ta (7)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ta (8)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ta (9)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ta (10)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ta (11)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ta (12)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ta (13)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ta (14)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ta (15)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ta (16)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ta (17)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ta (18)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_ta (19)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_va (0)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_va (1)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_va (2)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_va (3)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_va (4)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_va (5)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_va (6)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_va (7)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_va (8)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_va (9)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_va (10)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_va (11)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_va (12)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_va (13)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_va (14)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_va (15)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_va (16)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_va (17)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_va (18)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_va (19)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_wa (0)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_wa (1)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_wa (2)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_wa (3)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_wa (4)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_wa (5)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_wa (6)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_wa (7)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_wa (8)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_wa (9)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_wa (10)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_wa (11)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_wa (12)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_wa (13)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_wa (14)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_wa (15)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_wa (16)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_wa (17)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_wa (18)_ready.jpg
+[2026-06-12 22:49:14] Gambar hilang: f:\tugas proyek img process\05_GUI_App\output\ready\average\aksun_wa (19)_ready.jpg
+[2026-06-12 22:49:14] Dataset Input disimpan: inputs_200_785.npy
+[2026-06-12 22:49:14] Mulai Create Dataset Labels...
+[2026-06-12 22:49:14] Dataset Labels disimpan: labels_200_11.npy
+[2026-06-12 23:00:18] Mulai Color-to-Grayscale Conversion...
+[2026-06-12 23:00:45] Color-to-Grayscale Conversion selesai.
+[2026-06-12 23:00:55] Mulai Binarization...
+[2026-06-12 23:04:18] Binarization selesai.
+[2026-06-12 23:11:12] Mulai Resizing (Pooling: average)...
+[2026-06-12 23:21:44] Resizing & Ready generation selesai.
+[2026-06-12 23:23:13] Mulai Create Dataset Inputs (average)...
+[2026-06-12 23:23:13] Dataset Input disimpan: inputs_200_785.npy
+[2026-06-12 23:23:13] Mulai Create Dataset Labels...
+[2026-06-12 23:23:13] Dataset Labels disimpan: labels_200_11.npy
+[2026-06-12 23:23:17] Mulai Randomize Dataset...
+[2026-06-12 23:23:17] Randomize Dataset selesai.
+[2026-06-12 23:23:20] Mulai Training ANN...
+[2026-06-12 23:23:20] Epoch = 1, Accuracy: 14.0%
+[2026-06-12 23:23:20] Epoch = 10, Accuracy: 91.5%
+[2026-06-12 23:23:20] Epoch = 20, Accuracy: 97.5%
+[2026-06-12 23:23:20] Epoch = 30, Accuracy: 99.0%
+[2026-06-12 23:23:21] Epoch = 40, Accuracy: 100.0%
+[2026-06-12 23:23:21] Epoch = 50, Accuracy: 100.0%
+[2026-06-12 23:23:21] Epoch = 60, Accuracy: 100.0%
+[2026-06-12 23:23:21] Epoch = 70, Accuracy: 100.0%
+[2026-06-12 23:23:21] Epoch = 80, Accuracy: 100.0%
+[2026-06-12 23:23:21] Epoch = 90, Accuracy: 100.0%
+[2026-06-12 23:23:21] Epoch = 100, Accuracy: 100.0%
+[2026-06-12 23:23:21] Training ANN Selesai.
