@@ -415,3 +415,52 @@
 [2026-06-12 23:23:21] Epoch = 90, Accuracy: 100.0%
 [2026-06-12 23:23:21] Epoch = 100, Accuracy: 100.0%
 [2026-06-12 23:23:21] Training ANN Selesai.
+[2026-06-13 13:24:13] Folder input diubah: F:/tugas proyek img process/05_GUI_App/input
+[2026-06-13 13:35:44] Mulai Color-to-Grayscale Conversion...
+[2026-06-13 13:36:30] Color-to-Grayscale Conversion selesai.
+[2026-06-13 13:36:33] Mulai Binarization...
+[2026-06-13 13:40:23] Binarization selesai.
+[2026-06-13 13:45:24] Mulai Resizing (Pooling: average)...
+[2026-06-13 13:47:38] Folder input diubah: F:/tugas proyek img process/05_GUI_App/input
+[2026-06-13 13:47:39] Mulai Resizing (Pooling: average)...
+[2026-06-13 13:58:32] Resizing & Ready generation selesai.
+[2026-06-13 14:01:06] Mulai Create Dataset Inputs (average)...
+[2026-06-13 14:01:06] Dataset Input disimpan: inputs_200_401.npy
+[2026-06-13 14:01:06] Mulai Create Dataset Labels...
+[2026-06-13 14:01:06] Dataset Labels disimpan: labels_200_11.npy
+[2026-06-13 14:01:10] Mulai Randomize Dataset...
+[2026-06-13 14:01:10] Randomize Dataset selesai.
+[2026-06-13 14:01:15] Mulai Training ANN...
+[2026-06-13 14:01:15] Epoch = 1, Accuracy: 10.5%
+[2026-06-13 14:01:15] Epoch = 10, Accuracy: 91.5%
+[2026-06-13 14:01:15] Epoch = 20, Accuracy: 97.0%
+[2026-06-13 14:01:15] Epoch = 30, Accuracy: 98.5%
+[2026-06-13 14:01:15] Epoch = 40, Accuracy: 99.5%
+[2026-06-13 14:01:15] Epoch = 50, Accuracy: 99.5%
+[2026-06-13 14:01:15] Epoch = 60, Accuracy: 100.0%
+[2026-06-13 14:01:15] Epoch = 70, Accuracy: 100.0%
+[2026-06-13 14:01:15] Epoch = 80, Accuracy: 100.0%
+[2026-06-13 14:01:15] Epoch = 90, Accuracy: 100.0%
+[2026-06-13 14:01:16] Epoch = 100, Accuracy: 100.0%
+[2026-06-13 14:01:16] Training ANN Selesai.
+[2026-06-13 14:09:01] Mulai Resizing (Pooling: average)...
+[2026-06-13 14:25:21] Resizing & Ready generation selesai.
+[2026-06-13 14:27:40] Mulai Create Dataset Inputs (average)...
+[2026-06-13 14:27:40] Dataset Input disimpan: inputs_200_401.npy
+[2026-06-13 14:27:40] Mulai Create Dataset Labels...
+[2026-06-13 14:27:40] Dataset Labels disimpan: labels_200_11.npy
+[2026-06-13 14:27:43] Mulai Randomize Dataset...
+[2026-06-13 14:27:43] Randomize Dataset selesai.
+[2026-06-13 14:27:46] Mulai Training ANN...
+[2026-06-13 14:27:46] Epoch = 1, Accuracy: 10.0%
+[2026-06-13 14:27:47] Epoch = 10, Accuracy: 84.5%
+[2026-06-13 14:27:47] Epoch = 20, Accuracy: 92.0%
+[2026-06-13 14:27:47] Epoch = 30, Accuracy: 98.0%
+[2026-06-13 14:27:47] Epoch = 40, Accuracy: 99.0%
+[2026-06-13 14:27:47] Epoch = 50, Accuracy: 100.0%
+[2026-06-13 14:27:47] Epoch = 60, Accuracy: 100.0%
+[2026-06-13 14:27:47] Epoch = 70, Accuracy: 100.0%
+[2026-06-13 14:27:47] Epoch = 80, Accuracy: 100.0%
+[2026-06-13 14:27:47] Epoch = 90, Accuracy: 100.0%
+[2026-06-13 14:27:48] Epoch = 100, Accuracy: 100.0%
+[2026-06-13 14:27:48] Training ANN Selesai.
