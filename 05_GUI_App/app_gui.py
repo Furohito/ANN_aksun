@@ -3,7 +3,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 import tkinter as tk
-from tkinter import ttk, messagebox
+from tkinter import ttk, messagebox, filedialog
 import datetime
 
 CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -258,10 +258,11 @@ def simpan_debug(dir_out, file_input, pic_ori, pic_gs, pic_bin, pic_clean, pic_c
 def process_grayscale_batch(app):
     write_log("Mulai Color-to-Grayscale Conversion...")
     app.preview_stage.set("Grayscale")
+    input_dir = app.input_path.get()
     for kelas in KELAS:
         for idx in range(JUMLAH_SAMPEL_PER_KELAS):
             fname = f"{kelas} ({idx}).jpg"
-            pic = baca_gambar(PATH_INPUT, fname)
+            pic = baca_gambar(input_dir, fname)
             if pic is not None:
                 pic_gs = grayscale(pic)
                 plt.imsave(os.path.join(PATH_OUT_GS, fname), pic_gs, cmap="gray")
@@ -278,10 +279,11 @@ def process_grayscale_batch(app):
 def process_binarization_batch(app):
     write_log("Mulai Binarization...")
     app.preview_stage.set("Binarization")
+    input_dir = app.input_path.get()
     for kelas in KELAS:
         for idx in range(JUMLAH_SAMPEL_PER_KELAS):
             fname = f"{kelas} ({idx}).jpg"
-            pic = baca_gambar(PATH_INPUT, fname)
+            pic = baca_gambar(input_dir, fname)
             if pic is not None:
                 pic_gs = grayscale(pic)
                 pic_bin, _ = binarisasi(pic_gs)
@@ -299,13 +301,14 @@ def process_binarization_batch(app):
 def process_resizing_batch(app, row_size, col_size, mode_pooling):
     write_log(f"Mulai Resizing (Pooling: {mode_pooling})...")
     app.preview_stage.set("Ready")
+    input_dir = app.input_path.get()
     out_dir_res = PATH_OUT_RESIZE_AVG if mode_pooling == "average" else PATH_OUT_RESIZE_MAX
     out_dir_ready = PATH_OUT_READY_AVG if mode_pooling == "average" else PATH_OUT_READY_MAX
     
     for kelas in KELAS:
         for idx in range(JUMLAH_SAMPEL_PER_KELAS):
             fname = f"{kelas} ({idx}).jpg"
-            pic_ori = baca_gambar(PATH_INPUT, fname)
+            pic_ori = baca_gambar(input_dir, fname)
             if pic_ori is not None:
                 pic_gs = grayscale(pic_ori)
                 pic_bin, th = binarisasi(pic_gs)
@@ -496,14 +499,14 @@ def test_ann_by_index(index1, input_file, label_file, inp_row, inp_col):
         w_h_o = np.load(os.path.join(PATH_ANN, "a3_w_h_o.npy"))
     except Exception as e:
         messagebox.showerror("Error Load File", f"Gagal memuat file:\n{e}\n\nPastikan sudah jalankan:\n1. Create Dataset + Label\n2. Randomize Dataset\n3. ANN Training\n(dengan Row/Col dan Pooling Mode yang sama)")
-        return None, None, None
+        return None, None, None, None, None
 
     inputs = inputs_full[:, 1:] / 255.0
     labels = labels_full[:, 1:]
     
     if index1 < 0 or index1 >= len(inputs):
         messagebox.showerror("Error", "Index di luar batas dataset.")
-        return None, None, None
+        return None, None, None, None, None
         
     inp = inputs[index1]
     label_asli_arr = labels[index1]
@@ -520,7 +523,10 @@ def test_ann_by_index(index1, input_file, label_file, inp_row, inp_col):
     label_hasil = konversi(output)
     label_asli = konversi(label_asli_arr)
     
-    return label_hasil, label_asli, inp.reshape(inp_row, inp_col)
+    orig_idx = int(inputs_full[index1, 0])
+    orig_kelas = int(labels_full[index1, 1:].argmax())
+    
+    return label_hasil, label_asli, inp.reshape(inp_row, inp_col), orig_idx, orig_kelas
 
 # ====================================================================
 # GUI APPLICATION
@@ -529,7 +535,7 @@ class AppGUI:
     def __init__(self, root):
         self.root = root
         self.root.title("Aksara Vision — Image Processing & ANN")
-        self.root.geometry("1100x720")
+        self.root.geometry("1280x800")
 
         # colors
         self.BG = "#f0f2f5"
@@ -548,34 +554,37 @@ class AppGUI:
         style.theme_use("clam")
 
         style.configure(".", background=self.CARD, foreground=self.TEXT,
-                        fieldbackground=self.CARD, font=("Segoe UI", 9))
+                        fieldbackground=self.CARD, font=("Segoe UI", 10))
         style.configure("TFrame", background=self.BG)
         style.configure("TLabel", background=self.BG, foreground=self.TEXT)
-        style.configure("TRadiobutton", background=self.CARD, foreground=self.TEXT, font=("Segoe UI", 9))
+        style.configure("TRadiobutton", background=self.CARD, foreground=self.TEXT, font=("Segoe UI", 10))
         style.map("TRadiobutton", background=[("active", "#f8fafc")])
 
         style.configure("TEntry", fieldbackground="#f8fafc", foreground=self.TEXT,
-                        bordercolor=self.BORDER, insertcolor=self.BLUE, font=("Segoe UI", 9))
+                        bordercolor=self.BORDER, insertcolor=self.BLUE, font=("Segoe UI", 10))
         style.map("TEntry", fieldbackground=[("focus", "#ffffff")])
 
         style.configure("TCombobox", fieldbackground="#f8fafc", foreground=self.TEXT,
-                        bordercolor=self.BORDER, arrowcolor=self.BLUE, font=("Segoe UI", 9))
+                        bordercolor=self.BORDER, arrowcolor=self.BLUE, font=("Segoe UI", 10))
         style.map("TCombobox",
                   fieldbackground=[("readonly", "#f8fafc"), ("focus", "#ffffff")],
                   foreground=[("readonly", self.TEXT)])
 
         style.configure("TSeparator", background=self.BORDER)
 
+        self.input_path = tk.StringVar(value=PATH_INPUT)
         self.preview_class = tk.StringVar(value=KELAS[0])
         self.preview_index = tk.IntVar(value=0)
         self.preview_stage = tk.StringVar(value="Original")
         self.pooling_mode = tk.StringVar(value="average")
-        self.row_size = tk.IntVar(value=28)
-        self.col_size = tk.IntVar(value=28)
+        self.row_size = tk.StringVar(value="")
+        self.col_size = tk.StringVar(value="")
 
         self.last_test_img = None
         self.last_test_true_label = ""
         self.last_test_pred_label = ""
+        self.last_test_orig_idx = 0
+        self.last_test_orig_kelas = 0
 
         self.setup_ui()
         create_required_folders()
@@ -583,46 +592,61 @@ class AppGUI:
     def setup_ui(self):
         # ─── ROOT ───
         root = tk.Frame(self.root, bg=self.BG)
-        root.pack(fill=tk.BOTH, expand=True, padx=12, pady=12)
+        root.pack(fill=tk.BOTH, expand=True, padx=14, pady=14)
 
         # ─── LEFT ───
         left = tk.Frame(root, bg=self.CARD, highlightbackground=self.BORDER, highlightthickness=1)
-        left.pack(side=tk.LEFT, fill=tk.Y, padx=(0, 8), ipadx=14, ipady=14)
+        left.pack(side=tk.LEFT, fill=tk.Y, padx=(0, 10), ipadx=20, ipady=16)
 
         # ─── RIGHT ───
         right = tk.Frame(root, bg=self.CARD, highlightbackground=self.BORDER, highlightthickness=1)
         right.pack(side=tk.RIGHT, fill=tk.BOTH, expand=True)
 
         # ═══════ LEFT CONTENT ═══════
-        tk.Label(left, text="Pengaturan", font=("Segoe UI", 12, "bold"),
-                 fg=self.HDR, bg=self.CARD).pack(anchor=tk.W, pady=(0, 10))
+        tk.Label(left, text="Pengaturan", font=("Segoe UI", 14, "bold"),
+                 fg=self.HDR, bg=self.CARD).pack(anchor=tk.W, pady=(0, 12))
 
         # Pooling
-        tk.Label(left, text="Pooling Mode", font=("Segoe UI", 9, "bold"),
-                 fg=self.TEXT, bg=self.CARD).pack(anchor=tk.W, pady=(0, 2))
+        tk.Label(left, text="Pooling Mode", font=("Segoe UI", 10, "bold"),
+                 fg=self.TEXT, bg=self.CARD).pack(anchor=tk.W, pady=(0, 4))
         tk.Radiobutton(left, text="Average Pooling", variable=self.pooling_mode, value="average",
-                       font=("Segoe UI", 9), fg=self.TEXT, bg=self.CARD,
+                       font=("Segoe UI", 10), fg=self.TEXT, bg=self.CARD,
                        activebackground=self.CARD, activeforeground=self.BLUE,
                        selectcolor=self.CARD, highlightthickness=0
-                       ).pack(anchor=tk.W, padx=6)
+                       ).pack(anchor=tk.W, padx=8, pady=1)
         tk.Radiobutton(left, text="Max Pooling", variable=self.pooling_mode, value="max",
-                       font=("Segoe UI", 9), fg=self.TEXT, bg=self.CARD,
+                       font=("Segoe UI", 10), fg=self.TEXT, bg=self.CARD,
                        activebackground=self.CARD, activeforeground=self.BLUE,
                        selectcolor=self.CARD, highlightthickness=0
-                       ).pack(anchor=tk.W, padx=6)
+                       ).pack(anchor=tk.W, padx=8, pady=1)
 
         # Output size
-        tk.Label(left, text="Output Size", font=("Segoe UI", 9, "bold"),
-                 fg=self.TEXT, bg=self.CARD).pack(anchor=tk.W, pady=(10, 2))
+        tk.Label(left, text="Output Size (Row × Col)", font=("Segoe UI", 10, "bold"),
+                 fg=self.TEXT, bg=self.CARD).pack(anchor=tk.W, pady=(12, 4))
         sz = tk.Frame(left, bg=self.CARD)
-        sz.pack(fill=tk.X, padx=6)
-        tk.Label(sz, text="Row", font=("Segoe UI", 8), fg=self.MUTED, bg=self.CARD).pack(side=tk.LEFT)
-        ttk.Entry(sz, textvariable=self.row_size, width=4).pack(side=tk.LEFT, padx=(2, 10))
-        tk.Label(sz, text="Col", font=("Segoe UI", 8), fg=self.MUTED, bg=self.CARD).pack(side=tk.LEFT)
-        ttk.Entry(sz, textvariable=self.col_size, width=4).pack(side=tk.LEFT, padx=(2, 0))
+        sz.pack(fill=tk.X, padx=8)
+        tk.Label(sz, text="Row:", font=("Segoe UI", 10), fg=self.TEXT, bg=self.CARD).pack(side=tk.LEFT)
+        ttk.Entry(sz, textvariable=self.row_size, width=5).pack(side=tk.LEFT, padx=(4, 12))
+        tk.Label(sz, text="Col:", font=("Segoe UI", 10), fg=self.TEXT, bg=self.CARD).pack(side=tk.LEFT)
+        ttk.Entry(sz, textvariable=self.col_size, width=5).pack(side=tk.LEFT, padx=(4, 0))
+
+        # Input folder
+        tk.Label(left, text="Folder Input", font=("Segoe UI", 10, "bold"),
+                 fg=self.TEXT, bg=self.CARD).pack(anchor=tk.W, pady=(12, 4))
+        folder_frame = tk.Frame(left, bg=self.CARD)
+        folder_frame.pack(fill=tk.X, padx=8, pady=(0, 8))
+        tk.Label(folder_frame, textvariable=self.input_path,
+                 font=("Segoe UI", 8), fg=self.MUTED, bg=self.CARD,
+                 wraplength=200, anchor=tk.W, justify=tk.LEFT).pack(fill=tk.X, pady=(0, 6))
+        tk.Button(folder_frame, text="Pilih Folder Input",
+                  font=("Segoe UI", 9, "bold"),
+                  fg="white", bg=self.BLUE, activebackground=self.BLUE_HOVER,
+                  activeforeground="white", bd=0, padx=10, pady=5,
+                  cursor="hand2", command=self.pilih_folder_input
+                  ).pack(fill=tk.X)
 
         # separator
-        ttk.Separator(left, orient=tk.HORIZONTAL).pack(fill=tk.X, pady=12)
+        ttk.Separator(left, orient=tk.HORIZONTAL).pack(fill=tk.X, pady=14)
 
         # Steps
         steps = [
@@ -643,81 +667,79 @@ class AppGUI:
             ("7", "ANN Testing", self.do_test_ann),
         ]
         self._header(left, "DATASET & ANN")
-        self.locked_btns = []
         for num, lbl, cmd in steps2:
-            btn = self._btn(left, num, lbl, cmd)
-            btn.config(state=tk.DISABLED)
-            self.locked_btns.append(btn)
+            self._btn(left, num, lbl, cmd)
 
         # ═══════ RIGHT CONTENT ═══════
 
         # Toolbar
         tb = tk.Frame(right, bg=self.CARD)
-        tb.pack(fill=tk.X, padx=12, pady=(10, 4))
+        tb.pack(fill=tk.X, padx=14, pady=(12, 6))
 
-        tk.Label(tb, text="Preview", font=("Segoe UI", 12, "bold"),
+        tk.Label(tb, text="Preview", font=("Segoe UI", 14, "bold"),
                  fg=self.HDR, bg=self.CARD).pack(side=tk.LEFT)
 
         # Controls
         ctrl = tk.Frame(right, bg=self.CARD)
-        ctrl.pack(fill=tk.X, padx=12, pady=(0, 4))
+        ctrl.pack(fill=tk.X, padx=14, pady=(0, 6))
 
-        tk.Label(ctrl, text="Class", font=("Segoe UI", 8), fg=self.MUTED, bg=self.CARD).pack(side=tk.LEFT)
+        tk.Label(ctrl, text="Class:", font=("Segoe UI", 10), fg=self.TEXT, bg=self.CARD).pack(side=tk.LEFT)
         cb_class = ttk.Combobox(ctrl, textvariable=self.preview_class, values=KELAS,
-                                state="readonly", width=12)
-        cb_class.pack(side=tk.LEFT, padx=(2, 10))
+                                state="readonly", width=14)
+        cb_class.pack(side=tk.LEFT, padx=(4, 12))
         cb_class.bind("<<ComboboxSelected>>", lambda e: self.refresh_preview())
 
-        tk.Label(ctrl, text="Index", font=("Segoe UI", 8), fg=self.MUTED, bg=self.CARD).pack(side=tk.LEFT)
+        tk.Label(ctrl, text="Index:", font=("Segoe UI", 10), fg=self.TEXT, bg=self.CARD).pack(side=tk.LEFT)
         cb_idx = ttk.Combobox(ctrl, textvariable=self.preview_index,
                               values=list(range(JUMLAH_SAMPEL_PER_KELAS)),
-                              state="readonly", width=3)
-        cb_idx.pack(side=tk.LEFT, padx=(2, 6))
+                              state="readonly", width=4)
+        cb_idx.pack(side=tk.LEFT, padx=(4, 8))
         cb_idx.bind("<<ComboboxSelected>>", lambda e: self.refresh_preview())
 
         for txt, cmd in [("< Prev", self.prev_image), ("Next >", self.next_image)]:
-            tk.Button(ctrl, text=txt, font=("Segoe UI", 8, "bold"),
+            tk.Button(ctrl, text=txt, font=("Segoe UI", 9, "bold"),
                       fg=self.BLUE, bg="#f0f4ff", activebackground="#dbeafe",
-                      activeforeground=self.BLUE_HOVER, bd=0, padx=8, pady=2,
+                      activeforeground=self.BLUE_HOVER, bd=0, padx=10, pady=4,
                       cursor="hand2", command=cmd
-                      ).pack(side=tk.LEFT, padx=2)
+                      ).pack(side=tk.LEFT, padx=3)
 
         # Stage
         stg = tk.Frame(right, bg=self.CARD)
-        stg.pack(fill=tk.X, padx=12, pady=(0, 6))
+        stg.pack(fill=tk.X, padx=14, pady=(0, 8))
 
-        tk.Label(stg, text="Stage", font=("Segoe UI", 8), fg=self.MUTED, bg=self.CARD).pack(side=tk.LEFT)
+        tk.Label(stg, text="Stage:", font=("Segoe UI", 10), fg=self.TEXT, bg=self.CARD).pack(side=tk.LEFT)
         stages = ["Original", "Grayscale", "Binarization", "Resizing", "Ready", "ANN Test Result"]
         cb_stage = ttk.Combobox(stg, textvariable=self.preview_stage, values=stages,
-                                state="readonly", width=16)
-        cb_stage.pack(side=tk.LEFT, padx=(2, 0))
+                                state="readonly", width=18)
+        cb_stage.pack(side=tk.LEFT, padx=(4, 0))
         cb_stage.bind("<<ComboboxSelected>>", lambda e: self.on_stage_change())
 
         # ANN test (hidden by default)
         self.ann_test_frame = tk.Frame(right, bg=self.CARD)
         tk.Label(self.ann_test_frame, text="Test Index (0-199):",
-                 font=("Segoe UI", 9), fg=self.TEXT, bg=self.CARD).pack(side=tk.LEFT)
+                 font=("Segoe UI", 10), fg=self.TEXT, bg=self.CARD).pack(side=tk.LEFT)
         self.ann_test_index_var = tk.StringVar()
-        ttk.Entry(self.ann_test_frame, textvariable=self.ann_test_index_var, width=6
-                  ).pack(side=tk.LEFT, padx=6)
-        tk.Button(self.ann_test_frame, text="Run", font=("Segoe UI", 8, "bold"),
+        ttk.Entry(self.ann_test_frame, textvariable=self.ann_test_index_var, width=8
+                  ).pack(side=tk.LEFT, padx=8)
+        tk.Button(self.ann_test_frame, text="Run", font=("Segoe UI", 9, "bold"),
                   fg="white", bg=self.BLUE, activebackground=self.BLUE_HOVER,
-                  activeforeground="white", bd=0, padx=12, pady=2,
+                  activeforeground="white", bd=0, padx=16, pady=4,
                   cursor="hand2", command=self.run_ann_test_index
                   ).pack(side=tk.LEFT)
-        self.ann_test_frame.pack(fill=tk.X, padx=12)
+        self.ann_test_frame.pack(fill=tk.X, padx=14)
         self.ann_test_frame.pack_forget()
 
         # Canvas
         self.cv = tk.Frame(right, bg="#f8fafc", highlightbackground=self.BORDER, highlightthickness=1)
-        self.cv.pack(fill=tk.BOTH, expand=True, padx=12, pady=(0, 10))
+        self.cv.pack(fill=tk.BOTH, expand=True, padx=14, pady=(0, 12))
 
-        self.fig, self.ax = plt.subplots(figsize=(5, 4.5))
+        self.fig, (self.ax_left, self.ax_right) = plt.subplots(1, 2, figsize=(10, 5.5))
         self.fig.patch.set_facecolor("#f8fafc")
-        self.ax.set_facecolor("#f8fafc")
-        for s in self.ax.spines.values():
-            s.set_color(self.BORDER)
-        self.ax.tick_params(colors=self.MUTED, labelsize=7)
+        for ax in (self.ax_left, self.ax_right):
+            ax.set_facecolor("#f8fafc")
+            for s in ax.spines.values():
+                s.set_color(self.BORDER)
+            ax.tick_params(colors=self.MUTED, labelsize=7)
 
         self.canvas = FigureCanvasTkAgg(self.fig, master=self.cv)
         w = self.canvas.get_tk_widget()
@@ -727,27 +749,73 @@ class AppGUI:
         self.refresh_preview()
 
     def _header(self, parent, text):
-        tk.Label(parent, text=text, font=("Segoe UI", 8, "bold"),
-                 fg=self.MUTED, bg=self.CARD).pack(anchor=tk.W, pady=(0, 4))
+        tk.Label(parent, text=text, font=("Segoe UI", 9, "bold"),
+                 fg=self.MUTED, bg=self.CARD).pack(anchor=tk.W, pady=(0, 6))
 
     def _btn(self, parent, num, label, command):
-        btn = tk.Button(parent, text=f"  {num}. {label}", font=("Segoe UI", 9),
+        btn = tk.Button(parent, text=f"  {num}. {label}", font=("Segoe UI", 10),
                         fg=self.BLUE, bg="#f0f4ff", activebackground="#dbeafe",
                         activeforeground=self.BLUE_HOVER, bd=0,
-                        padx=10, pady=5, anchor=tk.W, cursor="hand2",
+                        padx=12, pady=7, anchor=tk.W, cursor="hand2",
                         command=command)
-        btn.pack(fill=tk.X, pady=2, padx=6)
+        btn.pack(fill=tk.X, pady=3, padx=8)
         return btn
 
+    def pilih_folder_input(self):
+        folder = filedialog.askdirectory(
+            title="Pilih Folder Input Gambar",
+            initialdir=self.input_path.get()
+        )
+        if folder:
+            self.input_path.set(folder)
+            write_log(f"Folder input diubah: {folder}")
+
+    def _get_size(self):
+        try:
+            r = int(self.row_size.get())
+            c = int(self.col_size.get())
+            if r > 0 and c > 0:
+                return r, c
+        except ValueError:
+            pass
+        messagebox.showwarning("Ukuran", "Isi Row dan Col dengan angka positif sebelum melanjutkan.")
+        return None, None
+
     def _run_step3(self):
-        process_resizing_batch(self, self.row_size.get(), self.col_size.get(), self.pooling_mode.get())
-        for btn in self.locked_btns:
-            btn.config(state=tk.NORMAL)
+        r, c = self._get_size()
+        if r is None:
+            return
+        process_resizing_batch(self, r, c, self.pooling_mode.get())
         
+    def _switch_to_single_axis(self):
+        if hasattr(self, 'ax_left'):
+            self.ax_left.remove()
+            self.ax_right.remove()
+            del self.ax_left, self.ax_right
+        self.ax = self.fig.add_subplot(111)
+        self.ax.set_facecolor("#f8fafc")
+        for s in self.ax.spines.values():
+            s.set_color(self.BORDER)
+        self.ax.tick_params(colors=self.MUTED, labelsize=7)
+
+    def _switch_to_dual_axis(self):
+        if hasattr(self, 'ax'):
+            self.ax.remove()
+            del self.ax
+        self.ax_left = self.fig.add_subplot(121)
+        self.ax_right = self.fig.add_subplot(122)
+        for ax in (self.ax_left, self.ax_right):
+            ax.set_facecolor("#f8fafc")
+            for s in ax.spines.values():
+                s.set_color(self.BORDER)
+            ax.tick_params(colors=self.MUTED, labelsize=7)
+
     def on_stage_change(self):
         if self.preview_stage.get() == "ANN Test Result":
+            self._switch_to_single_axis()
             self.ann_test_frame.pack(fill=tk.X, before=self.cv)
         else:
+            self._switch_to_dual_axis()
             self.ann_test_frame.pack_forget()
         self.refresh_preview()
         
@@ -768,74 +836,84 @@ class AppGUI:
             self.refresh_preview()
             
     def refresh_preview(self):
-        self.ax.clear()
         stage = self.preview_stage.get()
-        
-        # Handle ANN Test Result stage separately
+
+        # --- Single Axis: ANN Test Result (tampil besar) ---
         if stage == "ANN Test Result":
+            if not hasattr(self, 'ax'):
+                self.canvas.draw()
+                return
+            self.ax.clear()
+            self.ax.axis("off")
             if self.last_test_img is not None:
                 self.ax.imshow(self.last_test_img, cmap="Greys")
-                self.ax.set_title(f"ANN Test Result\nTrue: {self.last_test_true_label} | Pred: {self.last_test_pred_label}")
-                self.ax.axis("off")
+                self.ax.set_title(
+                    f"ANN Test Result\nTrue: {self.last_test_true_label} | Pred: {self.last_test_pred_label}",
+                    fontsize=12, fontweight="bold"
+                )
             else:
-                self.ax.text(0.5, 0.5, "Belum ada test ANN.\nKlik tombol 'ANN Testing by Index'.", ha='center', va='center')
-                self.ax.axis("off")
+                self.ax.text(0.5, 0.5, "Belum ada test ANN.\nKlik tombol 'ANN Testing by Index'.", ha='center', va='center', fontsize=11)
             self.canvas.draw()
             return
-        
-        # Normal stages (Original, Grayscale, Binarization, Resizing, Ready)
+
+        # --- Dual Axis: Input (kiri) + Hasil Proses (kanan) ---
+        self.ax_left.clear()
+        self.ax_left.axis("off")
+        self.ax_right.clear()
+        self.ax_right.axis("off")
+
         kelas = self.preview_class.get()
         idx = self.preview_index.get()
         fname = f"{kelas} ({idx}).jpg"
-        
+
+        # Kiri: Original
         try:
-            if stage == "Original":
-                path = os.path.join(PATH_INPUT, fname)
-                img = plt.imread(path)
-                self.ax.imshow(img)
-            elif stage == "Grayscale":
-                path = os.path.join(PATH_OUT_GS, fname)
-                img = plt.imread(path)
-                self.ax.imshow(img, cmap="gray")
-            elif stage == "Binarization":
-                path = os.path.join(PATH_OUT_BIN, fname)
-                img = plt.imread(path)
-                self.ax.imshow(img, cmap="gray")
-            elif stage == "Resizing":
-                p_mode = self.pooling_mode.get()
-                out_dir = PATH_OUT_RESIZE_AVG if p_mode == "average" else PATH_OUT_RESIZE_MAX
-                path = os.path.join(out_dir, fname)
-                img = plt.imread(path)
-                self.ax.imshow(img, cmap="gray")
-            elif stage == "Ready":
-                p_mode = self.pooling_mode.get()
-                out_dir = PATH_OUT_READY_AVG if p_mode == "average" else PATH_OUT_READY_MAX
-                path = os.path.join(out_dir, f"{kelas} ({idx})_ready.jpg")
-                img = plt.imread(path)
-                self.ax.imshow(img, cmap="gray")
-                
-            self.ax.set_title(f"{stage} - {fname}")
-            self.ax.axis("off")
-        except Exception as e:
-            self.ax.text(0.5, 0.5, "Belum diproses.", ha='center', va='center')
-            self.ax.axis("off")
-            
+            path_ori = os.path.join(self.input_path.get(), fname)
+            img_ori = plt.imread(path_ori)
+            self.ax_left.imshow(img_ori)
+            self.ax_left.set_title(f"Input - {fname}", fontsize=9, fontweight="bold")
+        except Exception:
+            self.ax_left.text(0.5, 0.5, "Gambar tidak ditemukan", ha='center', va='center')
+
+        # Kanan: Stage terpilih
+        stage_map = {
+            "Original":      (None, None),
+            "Grayscale":     (PATH_OUT_GS, "gray"),
+            "Binarization":  (PATH_OUT_BIN, "gray"),
+            "Resizing":      (PATH_OUT_RESIZE_AVG if self.pooling_mode.get() == "average" else PATH_OUT_RESIZE_MAX, "gray"),
+            "Ready":         (PATH_OUT_READY_AVG if self.pooling_mode.get() == "average" else PATH_OUT_READY_MAX, "gray"),
+        }
+
+        if stage in stage_map:
+            out_dir, cmap = stage_map[stage]
+            if out_dir is None:
+                self.ax_right.text(0.5, 0.5, "Original\n(sama dengan kiri)", ha='center', va='center', fontsize=9)
+            else:
+                try:
+                    p = os.path.join(out_dir, f"{kelas} ({idx})_ready.jpg") if stage == "Ready" else os.path.join(out_dir, fname)
+                    img = plt.imread(p)
+                    self.ax_right.imshow(img, cmap=cmap)
+                    self.ax_right.set_title(f"{stage} - {fname}", fontsize=9, fontweight="bold")
+                except Exception:
+                    self.ax_right.text(0.5, 0.5, "Belum diproses.", ha='center', va='center', fontsize=9)
+        else:
+            self.ax_right.text(0.5, 0.5, "Pilih tahap proses.", ha='center', va='center', fontsize=9)
+
         self.canvas.draw()
         
     def do_create_dataset(self):
-        if self.locked_btns[0]["state"] == tk.DISABLED:
-            messagebox.showwarning("Terkunci", "Selesaikan Batch Processing (1-3) terlebih dahulu.")
+        r, c = self._get_size()
+        if r is None:
             return
-        r = self.row_size.get()
-        c = self.col_size.get()
         m_pool = self.pooling_mode.get()
         s, col = create_dataset_inputs(self, r, c, m_pool)
         m, o = create_dataset_labels(self)
         messagebox.showinfo("Sukses", f"Dataset & Label Dibuat!\nInputs: {s}x{col}\nLabels: {m}x{o}")
         
     def do_randomize(self):
-        r = self.row_size.get()
-        c = self.col_size.get()
+        r, c = self._get_size()
+        if r is None:
+            return
         col = r * c + 1
         m_pool = self.pooling_mode.get()
         in_file = f"inputs_200_{col}.npy"
@@ -843,8 +921,9 @@ class AppGUI:
         randomize_dataset(self, in_file, lb_file)
         
     def do_train_ann(self):
-        r = self.row_size.get()
-        c = self.col_size.get()
+        r, c = self._get_size()
+        if r is None:
+            return
         col = r * c + 1
         in_file = f"random_inputs_200_{col}.npy"
         lb_file = "random_labels_200_11.npy"
@@ -866,25 +945,31 @@ class AppGUI:
             messagebox.showerror("Error", "Index di luar batas (0-199).")
             return
             
-        r = self.row_size.get()
-        c = self.col_size.get()
+        r, c = self._get_size()
+        if r is None:
+            return
         col = r * c + 1
         in_file = f"random_inputs_200_{col}.npy"
         lb_file = "random_labels_200_11.npy"
         
         try:
-            res_label, true_label, img_data = test_ann_by_index(idx, in_file, lb_file, r, c)
+            res_label, true_label, img_data, orig_idx, orig_kelas = test_ann_by_index(idx, in_file, lb_file, r, c)
         except Exception as e:
             messagebox.showerror("Error Test ANN", f"Terjadi error saat testing:\n{e}")
             return
             
         if res_label is not None:
-            # Simpan hasil test untuk ditampilkan di stage "ANN Test Result"
+            # Simpan hasil test
             self.last_test_img = img_data
             self.last_test_true_label = true_label
             self.last_test_pred_label = res_label
+            self.last_test_orig_idx = orig_idx
+            self.last_test_orig_kelas = orig_kelas
             
-            # Refresh preview (sudah di stage ANN Test Result)
+            # Preview otomatis nunjukin gambar asli yang sesuai
+            self.preview_class.set(KELAS[orig_kelas])
+            self.preview_index.set(orig_idx)
+            
             self.refresh_preview()
             
             messagebox.showinfo("ANN Test Result", f"Index: {idx}\nLabel Asli: {true_label}\nHasil Prediksi: {res_label}")
